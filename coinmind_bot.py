@@ -62,7 +62,7 @@ STATE_FILE = "coinmind_state.json"
 
 # ─────────────────────────────────────────────────────────────────────────────
 
-exchange = ccxt.binance({"enableRateLimit": True})
+exchange = ccxt.kucoin({"enableRateLimit": True})
 
 # ── TELEGRAM ─────────────────────────────────────────────────────────────────
 def send(message):
